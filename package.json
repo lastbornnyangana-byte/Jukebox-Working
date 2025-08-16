@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "chokidar": "^4.0.3",
+    "music-metadata": "^11.8.2",
+    "sqlite3": "^5.1.7"
+  }
+}
